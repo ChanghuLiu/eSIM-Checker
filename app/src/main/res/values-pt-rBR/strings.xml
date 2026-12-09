@@ -125,7 +125,7 @@
     <string name="privacy_local_device_data">O fabricante, o modelo, a versão do Android e as informações de capacidade eSIM do dispositivo são processados apenas localmente.</string>
     <string name="privacy_no_account">Nenhuma conta é necessária.</string>
     <string name="privacy_no_backend">Nenhum servidor backend é usado.</string>
-    <string name="privacy_no_ads_analytics">Nenhum SDK de publicidade ou análise está incluído.</string>
+    <string name="privacy_no_ads_analytics">Quando ativados, os anúncios são fornecidos pelo Google Mobile Ads; nenhum SDK de análise separado é usado.</string>
     <string name="privacy_no_guarantee">O aplicativo não garante compatibilidade com uma operadora ou provedor de eSIM específico.</string>
     <string name="contact_label">Contato:</string>
     <string name="send_feedback">Enviar feedback</string>
@@ -158,6 +158,14 @@
     <string name="pro_pdf_saved">Relatório PDF salvo.</string>
     <string name="pro_pdf_error">Não foi possível criar o relatório PDF.</string>
     <string name="privacy_purchase_processing">O Google Play processa as compras Pro. O app salva o estado Pro localmente para restaurar o acesso consultando as compras do Google Play.</string>
-    <string name="privacy_ads_data">Quando os anúncios premiados estão ativados, o Google Mobile Ads pode coletar e compartilhar seu endereço IP (que pode estimar a localização geral), interações no app, como toques e visualizações de vídeo, informações de diagnóstico e identificadores do dispositivo/conta para publicidade, análise e prevenção a fraudes. Os dados são criptografados durante a transmissão. Os anúncios podem ser pré-carregados; assisti-los é opcional. Quando disponível, use Opções de privacidade de anúncios para gerenciar o consentimento.</string>
+    <string name="privacy_ads_data">Quando os anúncios estão ativados, incluindo banners e anúncios premiados, o Google Mobile Ads pode coletar e compartilhar seu endereço IP (que pode estimar a localização geral), interações no app, como toques e visualizações de vídeo, informações de diagnóstico e identificadores do dispositivo/conta para publicidade, análise e prevenção a fraudes. Os dados são criptografados durante a transmissão. Os anúncios podem ser pré-carregados; assisti-los é opcional. Quando disponível, use Opções de privacidade de anúncios para gerenciar o consentimento.</string>
     <string name="ad_privacy_options">Opções de privacidade de anúncios</string>
+
+    <string name="check_esim">Verificar eSIM</string>
+    <string name="check_entry_title">Verifique a compatibilidade da eSIM</string>
+    <string name="check_entry_description">Um anúncio premiado é exibido antes da verificação de compatibilidade. A verificação só começa depois que você recebe a recompensa.</string>
+    <string name="rewarded_check_disclosure">Um anúncio premiado é exibido antes da verificação da eSIM.</string>
+    <string name="rewarded_check_loading">Preparando um anúncio premiado.</string>
+    <string name="rewarded_check_not_earned">A verificação não começou porque a recompensa do anúncio não foi recebida. Toque no botão para tentar novamente.</string>
+    <string name="rewarded_check_unavailable">O anúncio premiado não está disponível no momento. Tente novamente.</string>
 </resources>

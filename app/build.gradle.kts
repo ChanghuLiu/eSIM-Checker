@@ -17,9 +17,22 @@ val releaseSigningPropertiesFile = providers
     .get()
 val releaseSigningProperties = Properties()
 val productionRewardedAdsEnabled = providers.gradleProperty("enableProductionRewardedAds").orNull == "true"
+val productionBannerAdsEnabled = providers.gradleProperty("enableProductionBannerAds").orNull == "true"
+val productionBannerAdUnitId = providers.gradleProperty("esimBannerAdUnitId")
+    .orElse("ca-app-pub-8828197651861282/2747138058")
+    .get()
 val umpTestFlowEnabled = providers.gradleProperty("enableUmpTestFlow").orNull == "true"
 val umpTestDeviceHashedId = providers.gradleProperty("umpTestDeviceHashedId").orNull.orEmpty()
 val releaseSigningConfigured = releaseSigningPropertiesFile.isFile
+
+if (productionBannerAdsEnabled &&
+    !Regex("ca-app-pub-\\d{16}/\\d{10}").matches(productionBannerAdUnitId)
+) {
+    error("Production Banner ads require -PesimBannerAdUnitId with a verified AdMob unit ID")
+}
+if (productionBannerAdUnitId == "ca-app-pub-3940256099942544/9214589741") {
+    error("Google's test Banner unit ID cannot be used as a production ID")
+}
 
 if (releaseSigningConfigured) {
     releaseSigningPropertiesFile.inputStream().use(releaseSigningProperties::load)
@@ -39,8 +52,8 @@ android {
         applicationId = "com.esim.checker"
         minSdk = 27
         targetSdk = 36
-        versionCode = 18
-        versionName = "0.9.9"
+        versionCode = 19
+        versionName = "0.9.10"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
@@ -68,6 +81,8 @@ android {
             }
             buildConfigField("String", "ADMOB_REWARDED_AD_UNIT_ID", "\"ca-app-pub-3940256099942544/5224354917\"")
             buildConfigField("String", "ADMOB_APP_OPEN_AD_UNIT_ID", "\"ca-app-pub-3940256099942544/9257395921\"")
+            buildConfigField("String", "ADMOB_BANNER_AD_UNIT_ID", "\"ca-app-pub-3940256099942544/9214589741\"")
+            buildConfigField("boolean", "BANNER_ADS_ENABLED", "true")
             buildConfigField("boolean", "REWARDED_ADS_ENABLED", "true")
             buildConfigField("boolean", "UMP_TEST_FLOW_ENABLED", umpTestFlowEnabled.toString())
             buildConfigField("String", "UMP_TEST_DEVICE_HASHED_ID", "\"$umpTestDeviceHashedId\"")
@@ -77,6 +92,8 @@ android {
             buildConfigField("String", "UMP_TEST_DEVICE_HASHED_ID", "\"\"")
             buildConfigField("String", "ADMOB_REWARDED_AD_UNIT_ID", "\"ca-app-pub-8828197651861282/8426966450\"")
             buildConfigField("String", "ADMOB_APP_OPEN_AD_UNIT_ID", "\"ca-app-pub-8828197651861282/3192106597\"")
+            buildConfigField("String", "ADMOB_BANNER_AD_UNIT_ID", "\"$productionBannerAdUnitId\"")
+            buildConfigField("boolean", "BANNER_ADS_ENABLED", productionBannerAdsEnabled.toString())
             buildConfigField("boolean", "REWARDED_ADS_ENABLED", productionRewardedAdsEnabled.toString())
             if (releaseSigningConfigured) {
                 signingConfig = signingConfigs.getByName("release")

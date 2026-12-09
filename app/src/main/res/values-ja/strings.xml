@@ -125,7 +125,7 @@
     <string name="privacy_local_device_data">メーカー、モデル、Android バージョン、eSIM 機能の情報は端末内でのみ処理されます。</string>
     <string name="privacy_no_account">アカウントは必要ありません。</string>
     <string name="privacy_no_backend">バックエンドサーバーは使用しません。</string>
-    <string name="privacy_no_ads_analytics">広告や分析 SDK は含まれていません。</string>
+    <string name="privacy_no_ads_analytics">広告は有効時に Google Mobile Ads から配信され、別個の分析 SDK は使用しません。</string>
     <string name="privacy_no_guarantee">特定の通信事業者や eSIM サービス提供元との対応を保証するものではありません。</string>
     <string name="contact_label">連絡先：</string>
     <string name="send_feedback">フィードバックを送信</string>
@@ -158,6 +158,14 @@
     <string name="pro_pdf_saved">PDFレポートを保存しました。</string>
     <string name="pro_pdf_error">PDFレポートを作成できませんでした。</string>
     <string name="privacy_purchase_processing">Proの購入処理は Google Play が行います。Google Playの購入情報を確認してアクセスを復元できるよう、アプリはProの状態を端末内に保存します。</string>
-    <string name="privacy_ads_data">Rewarded 広告が有効な場合、Google Mobile Ads は、IP アドレス（おおよその位置の推定に使われることがあります）、タップや動画視聴などのアプリ操作、診断情報、広告・分析・不正防止のための端末またはアカウント識別子を収集・共有することがあります。送信中のデータは暗号化されます。広告は事前に読み込まれる場合がありますが、視聴は任意です。表示される場合は「広告のプライバシー設定」で同意を管理できます。</string>
+    <string name="privacy_ads_data">バナー広告やリワード広告を含む広告が有効な場合、Google Mobile Ads は、IP アドレス（おおよその位置の推定に使われることがあります）、タップや動画視聴などのアプリ操作、診断情報、広告・分析・不正防止のための端末またはアカウント識別子を収集・共有することがあります。送信中のデータは暗号化されます。広告は事前に読み込まれる場合がありますが、視聴は任意です。表示される場合は「広告のプライバシー設定」で同意を管理できます。</string>
     <string name="ad_privacy_options">広告のプライバシー設定</string>
+
+    <string name="check_esim">eSIM を確認</string>
+    <string name="check_entry_title">eSIM の対応状況を確認</string>
+    <string name="check_entry_description">互換性の確認前にリワード広告が再生されます。報酬を獲得した後にのみ確認が開始されます。</string>
+    <string name="rewarded_check_disclosure">eSIM の確認前にリワード広告が再生されます。</string>
+    <string name="rewarded_check_loading">リワード広告を準備しています。</string>
+    <string name="rewarded_check_not_earned">広告の報酬を獲得できなかったため、確認は開始されませんでした。もう一度試すにはボタンをタップしてください。</string>
+    <string name="rewarded_check_unavailable">現在リワード広告を利用できません。もう一度お試しください。</string>
 </resources>

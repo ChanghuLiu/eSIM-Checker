@@ -125,7 +125,7 @@
     <string name="privacy_local_device_data">डिवाइस निर्माता, मॉडल, Android संस्करण और eSIM क्षमता की जानकारी केवल स्थानीय रूप से प्रोसेस की जाती है।</string>
     <string name="privacy_no_account">किसी खाते की आवश्यकता नहीं है।</string>
     <string name="privacy_no_backend">कोई बैकएंड सर्वर उपयोग नहीं किया जाता।</string>
-    <string name="privacy_no_ads_analytics">ऐप में विज्ञापन या एनालिटिक्स SDK शामिल नहीं है।</string>
+    <string name="privacy_no_ads_analytics">विज्ञापन चालू होने पर Google Mobile Ads उन्हें उपलब्ध कराता है; अलग एनालिटिक्स SDK का उपयोग नहीं किया जाता।</string>
     <string name="privacy_no_guarantee">ऐप किसी विशेष मोबाइल नेटवर्क या eSIM प्रदाता के साथ संगतता की गारंटी नहीं देता।</string>
     <string name="contact_label">संपर्क:</string>
     <string name="send_feedback">फ़ीडबैक भेजें</string>
@@ -158,6 +158,14 @@
     <string name="pro_pdf_saved">PDF रिपोर्ट सहेजी गई।</string>
     <string name="pro_pdf_error">PDF रिपोर्ट नहीं बनाई जा सकी।</string>
     <string name="privacy_purchase_processing">Pro खरीद का प्रबंधन Google Play करता है। Google Play खरीद की जाँच करके पहुँच बहाल करने के लिए ऐप Pro की स्थिति स्थानीय रूप से सहेजता है।</string>
-    <string name="privacy_ads_data">Rewarded विज्ञापन चालू होने पर Google Mobile Ads आपका IP पता (जिससे सामान्य स्थान का अनुमान लगाया जा सकता है), ऐप इंटरैक्शन जैसे टैप और वीडियो देखना, निदान जानकारी, तथा विज्ञापन, विश्लेषण और धोखाधड़ी रोकने के लिए डिवाइस/खाते के पहचानकर्ता एकत्र और साझा कर सकता है। डेटा भेजते समय एन्क्रिप्ट किया जाता है। विज्ञापन पहले से लोड हो सकते हैं; उन्हें देखना वैकल्पिक है। विकल्प दिखने पर Ad privacy options में सहमति प्राथमिकताएँ बदलें।</string>
+    <string name="privacy_ads_data">बैनर और Rewarded विज्ञापनों सहित विज्ञापन चालू होने पर Google Mobile Ads आपका IP पता (जिससे सामान्य स्थान का अनुमान लगाया जा सकता है), ऐप इंटरैक्शन जैसे टैप और वीडियो देखना, निदान जानकारी, तथा विज्ञापन, विश्लेषण और धोखाधड़ी रोकने के लिए डिवाइस/खाते के पहचानकर्ता एकत्र और साझा कर सकता है। डेटा भेजते समय एन्क्रिप्ट किया जाता है। विज्ञापन पहले से लोड हो सकते हैं; उन्हें देखना वैकल्पिक है। विकल्प दिखने पर Ad privacy options में सहमति प्राथमिकताएँ बदलें।</string>
     <string name="ad_privacy_options">विज्ञापन गोपनीयता विकल्प</string>
+
+    <string name="check_esim">eSIM जाँचें</string>
+    <string name="check_entry_title">अपनी eSIM संगतता जाँचें</string>
+    <string name="check_entry_description">संगतता जाँच से पहले Rewarded विज्ञापन चलता है। जाँच तभी शुरू होती है जब आपको इनाम मिलता है।</string>
+    <string name="rewarded_check_disclosure">आपकी eSIM जाँच से पहले Rewarded विज्ञापन चलता है।</string>
+    <string name="rewarded_check_loading">Rewarded विज्ञापन तैयार हो रहा है।</string>
+    <string name="rewarded_check_not_earned">विज्ञापन का इनाम नहीं मिलने के कारण जाँच शुरू नहीं हुई। फिर से कोशिश करने के लिए बटन दबाएँ।</string>
+    <string name="rewarded_check_unavailable">अभी Rewarded विज्ञापन उपलब्ध नहीं है। कृपया फिर से कोशिश करें।</string>
 </resources>

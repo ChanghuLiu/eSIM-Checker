@@ -125,7 +125,7 @@
     <string name="privacy_local_device_data">Le fabricant, le modèle, la version d’Android et les informations de capacité eSIM de l’appareil sont traités uniquement localement.</string>
     <string name="privacy_no_account">Aucun compte n’est requis.</string>
     <string name="privacy_no_backend">Aucun serveur backend n’est utilisé.</string>
-    <string name="privacy_no_ads_analytics">Aucun SDK publicitaire ou d’analyse n’est inclus.</string>
+    <string name="privacy_no_ads_analytics">Lorsqu’elles sont activées, les annonces sont fournies par Google Mobile Ads ; aucun SDK d’analyse distinct n’est utilisé.</string>
     <string name="privacy_no_guarantee">L’application ne garantit pas la compatibilité avec un opérateur ou un fournisseur eSIM spécifique.</string>
     <string name="contact_label">Contact :</string>
     <string name="send_feedback">Envoyer des commentaires</string>
@@ -158,6 +158,14 @@
     <string name="pro_pdf_saved">Rapport PDF enregistré.</string>
     <string name="pro_pdf_error">Impossible de créer le rapport PDF.</string>
     <string name="privacy_purchase_processing">Google Play traite les achats Pro. L’application stocke localement l’état Pro afin de restaurer l’accès en vérifiant les achats Google Play.</string>
-    <string name="privacy_ads_data">Lorsque les annonces avec récompense sont activées, Google Mobile Ads peut collecter et partager votre adresse IP (qui peut servir à estimer votre localisation générale), vos interactions avec l’application comme les appuis et les vidéos vues, des informations de diagnostic et des identifiants d’appareil ou de compte à des fins publicitaires, analytiques et de prévention de la fraude. Les données sont chiffrées pendant leur transfert. Les annonces peuvent être préchargées ; leur visionnage est facultatif. Si l’option apparaît, gérez vos choix avec Options de confidentialité des annonces.</string>
+    <string name="privacy_ads_data">Lorsque les annonces sont activées, y compris les bannières et les annonces avec récompense, Google Mobile Ads peut collecter et partager votre adresse IP (qui peut servir à estimer votre localisation générale), vos interactions avec l’application comme les appuis et les vidéos vues, des informations de diagnostic et des identifiants d’appareil ou de compte à des fins publicitaires, analytiques et de prévention de la fraude. Les données sont chiffrées lors du transfert. Les annonces peuvent être préchargées ; leur visionnage est facultatif. Si l’option apparaît, gérez vos choix avec Options de confidentialité des annonces.</string>
     <string name="ad_privacy_options">Options de confidentialité des annonces</string>
+
+    <string name="check_esim">Vérifier eSIM</string>
+    <string name="check_entry_title">Vérifiez la compatibilité eSIM</string>
+    <string name="check_entry_description">Une annonce avec récompense est diffusée avant la vérification de compatibilité. Celle-ci ne commence que lorsque vous recevez la récompense.</string>
+    <string name="rewarded_check_disclosure">Une annonce avec récompense est diffusée avant votre vérification eSIM.</string>
+    <string name="rewarded_check_loading">Préparation d’une annonce avec récompense.</string>
+    <string name="rewarded_check_not_earned">La vérification n’a pas commencé, car la récompense de l’annonce n’a pas été obtenue. Appuyez sur le bouton pour réessayer.</string>
+    <string name="rewarded_check_unavailable">L’annonce avec récompense est momentanément indisponible. Veuillez réessayer.</string>
 </resources>
