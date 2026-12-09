@@ -125,7 +125,7 @@
     <string name="privacy_local_device_data">기기 제조업체, 모델, Android 버전 및 eSIM 기능 정보는 기기에서만 처리됩니다.</string>
     <string name="privacy_no_account">계정이 필요하지 않습니다.</string>
     <string name="privacy_no_backend">백엔드 서버를 사용하지 않습니다.</string>
-    <string name="privacy_no_ads_analytics">광고 또는 분석 SDK가 포함되어 있지 않습니다.</string>
+    <string name="privacy_no_ads_analytics">광고가 사용 설정되면 Google Mobile Ads에서 광고를 제공하며 별도의 분석 SDK는 사용하지 않습니다.</string>
     <string name="privacy_no_guarantee">특정 이동통신사 또는 eSIM 제공업체와의 호환성을 보장하지 않습니다.</string>
     <string name="contact_label">연락처:</string>
     <string name="send_feedback">피드백 보내기</string>
@@ -158,6 +158,14 @@
     <string name="pro_pdf_saved">PDF 보고서를 저장했습니다.</string>
     <string name="pro_pdf_error">PDF 보고서를 만들 수 없습니다.</string>
     <string name="privacy_purchase_processing">Pro 구매는 Google Play에서 처리합니다. 앱은 Google Play 구매를 확인해 접근을 복원할 수 있도록 Pro 권한 상태를 기기에 저장합니다.</string>
-    <string name="privacy_ads_data">Rewarded 광고가 사용 설정되면 Google Mobile Ads가 일반 위치를 추정하는 데 쓰일 수 있는 IP 주소, 탭과 동영상 시청 같은 앱 상호작용, 진단 정보, 광고·분석·사기 방지를 위한 기기/계정 식별자를 수집하고 공유할 수 있습니다. 전송 중 데이터는 암호화됩니다. 광고가 미리 로드될 수 있지만 시청은 선택 사항입니다. 표시되는 경우 광고 개인정보 보호 옵션에서 동의를 관리하세요.</string>
+    <string name="privacy_ads_data">배너 광고와 리워드 광고를 포함한 광고가 사용 설정되면 Google Mobile Ads가 일반 위치를 추정하는 데 쓰일 수 있는 IP 주소, 탭과 동영상 시청 같은 앱 상호작용, 진단 정보, 광고·분석·사기 방지를 위한 기기/계정 식별자를 수집하고 공유할 수 있습니다. 전송 중 데이터는 암호화됩니다. 광고가 미리 로드될 수 있지만 시청은 선택 사항입니다. 표시되는 경우 광고 개인정보 보호 옵션에서 동의를 관리하세요.</string>
     <string name="ad_privacy_options">광고 개인정보 보호 옵션</string>
+
+    <string name="check_esim">eSIM 확인</string>
+    <string name="check_entry_title">eSIM 호환성 확인</string>
+    <string name="check_entry_description">호환성을 확인하기 전에 리워드 광고가 재생됩니다. 보상을 받아야 확인이 시작됩니다.</string>
+    <string name="rewarded_check_disclosure">eSIM 확인 전에 리워드 광고가 재생됩니다.</string>
+    <string name="rewarded_check_loading">리워드 광고를 준비하는 중입니다.</string>
+    <string name="rewarded_check_not_earned">광고 보상을 받지 못해 확인이 시작되지 않았습니다. 다시 시도하려면 버튼을 탭하세요.</string>
+    <string name="rewarded_check_unavailable">지금은 리워드 광고를 사용할 수 없습니다. 다시 시도해 주세요.</string>
 </resources>

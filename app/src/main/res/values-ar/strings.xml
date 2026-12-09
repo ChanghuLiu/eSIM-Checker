@@ -125,7 +125,7 @@
     <string name="privacy_local_device_data">تتم معالجة معلومات الشركة المصنّعة للجهاز والطراز وإصدار Android وإمكانات eSIM محليًا فقط.</string>
     <string name="privacy_no_account">لا يلزم وجود حساب.</string>
     <string name="privacy_no_backend">لا يتم استخدام خادم خلفي.</string>
-    <string name="privacy_no_ads_analytics">لا يتضمن التطبيق أي حزمة SDK للإعلانات أو التحليلات.</string>
+    <string name="privacy_no_ads_analytics">تُقدَّم الإعلانات عند تفعيلها عبر Google Mobile Ads؛ ولا يتم استخدام حزمة تحليلات منفصلة.</string>
     <string name="privacy_no_guarantee">لا يضمن التطبيق التوافق مع شركة اتصالات أو مزود eSIM محدد.</string>
     <string name="contact_label">التواصل:</string>
     <string name="send_feedback">إرسال ملاحظات</string>
@@ -158,6 +158,14 @@
     <string name="pro_pdf_saved">تم حفظ تقرير PDF.</string>
     <string name="pro_pdf_error">تعذر إنشاء تقرير PDF.</string>
     <string name="privacy_purchase_processing">يعالج Google Play مشتريات Pro. يخزن التطبيق حالة الاستحقاق محليًا لاستعادة الوصول بالتحقق من مشتريات Google Play.</string>
-    <string name="privacy_ads_data">عند تفعيل الإعلانات بمكافأة، قد تجمع Google Mobile Ads عنوان IP الخاص بك ومشاركته (وقد يُستخدم لتقدير الموقع العام)، وتفاعلات التطبيق مثل النقرات ومشاهدات الفيديو، ومعلومات التشخيص، ومعرّفات الجهاز أو الحساب لأغراض الإعلان والتحليلات ومنع الاحتيال. تُشفّر البيانات أثناء النقل. قد يتم تحميل الإعلانات مسبقًا؛ ومشاهدة الإعلان اختيارية. عند ظهور الخيار، استخدم خيارات خصوصية الإعلانات لإدارة الموافقة.</string>
+    <string name="privacy_ads_data">عند تفعيل الإعلانات، بما فيها إعلانات البانر والإعلانات بمكافأة، قد تجمع Google Mobile Ads عنوان IP الخاص بك وتشاركه (وقد يُستخدم لتقدير الموقع العام)، وتفاعلات التطبيق مثل النقرات ومشاهدات الفيديو، ومعلومات التشخيص، ومعرّفات الجهاز أو الحساب لأغراض الإعلان والتحليلات ومنع الاحتيال. تُشفّر البيانات أثناء النقل. قد يتم تحميل الإعلانات مسبقًا؛ ومشاهدة الإعلان اختيارية. عند ظهور الخيار، استخدم خيارات خصوصية الإعلانات لإدارة الموافقة.</string>
     <string name="ad_privacy_options">خيارات خصوصية الإعلانات</string>
+
+    <string name="check_esim">التحقق من eSIM</string>
+    <string name="check_entry_title">تحقق من توافق eSIM</string>
+    <string name="check_entry_description">يُعرض إعلان بمكافأة قبل فحص التوافق. ولا يبدأ الفحص إلا بعد الحصول على المكافأة.</string>
+    <string name="rewarded_check_disclosure">يُعرض إعلان بمكافأة قبل فحص eSIM.</string>
+    <string name="rewarded_check_loading">جارٍ تجهيز إعلان بمكافأة.</string>
+    <string name="rewarded_check_not_earned">لم يبدأ الفحص لأن مكافأة الإعلان لم تُستحق. اضغط على الزر للمحاولة مرة أخرى.</string>
+    <string name="rewarded_check_unavailable">الإعلان بمكافأة غير متاح الآن. يُرجى المحاولة مرة أخرى.</string>
 </resources>

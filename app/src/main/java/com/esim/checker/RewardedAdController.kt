@@ -21,6 +21,8 @@ class RewardedAdController(
     private val context: Context,
     private val onReadyChanged: (Boolean) -> Unit,
     private val onPrivacyOptionsRequiredChanged: (Boolean) -> Unit,
+    private val onAdRequestsAllowedChanged: (Boolean) -> Unit,
+    private val onFullScreenAdShowingChanged: (Boolean) -> Unit,
 ) {
     private var rewarded: RewardedAd? = null
     private var loading = false
@@ -35,6 +37,7 @@ class RewardedAdController(
         if (!adsFeatureEnabled()) return
         if (BuildConfig.DEBUG && !BuildConfig.UMP_TEST_FLOW_ENABLED) {
             requestAdsAllowed = true
+            onAdRequestsAllowedChanged(true)
             initializeAndLoad()
             return
         }
@@ -60,6 +63,7 @@ class RewardedAdController(
                 UserMessagingPlatform.loadAndShowConsentFormIfRequired(activity) {
                     updatePrivacyOptionsRequirement()
                     requestAdsAllowed = consentInformation.canRequestAds()
+                    onAdRequestsAllowedChanged(requestAdsAllowed)
                     if (requestAdsAllowed) initializeAndLoad()
                 }
             },
@@ -67,6 +71,7 @@ class RewardedAdController(
                 // UMP may still hold a valid choice from an earlier session.
                 updatePrivacyOptionsRequirement()
                 requestAdsAllowed = consentInformation.canRequestAds()
+                onAdRequestsAllowedChanged(requestAdsAllowed)
                 if (requestAdsAllowed) initializeAndLoad()
             },
         )
@@ -79,6 +84,7 @@ class RewardedAdController(
         UserMessagingPlatform.showPrivacyOptionsForm(activity) {
             updatePrivacyOptionsRequirement()
             requestAdsAllowed = consentInformation.canRequestAds()
+            onAdRequestsAllowedChanged(requestAdsAllowed)
             if (requestAdsAllowed) initializeAndLoad()
         }
     }
@@ -92,16 +98,22 @@ class RewardedAdController(
     }
 
     private fun adsFeatureEnabled(): Boolean =
+        BuildConfig.DEBUG || BuildConfig.REWARDED_ADS_ENABLED || BuildConfig.BANNER_ADS_ENABLED
+
+    private fun rewardedFeatureEnabled(): Boolean =
         BuildConfig.DEBUG || BuildConfig.REWARDED_ADS_ENABLED
 
     private fun initializeAndLoad() {
         if (!adsFeatureEnabled() || !requestAdsAllowed || sdkInitialized) return
         sdkInitialized = true
-        MobileAds.initialize(context) { loadRewarded() }
+        MobileAds.initialize(context) {
+            onAdRequestsAllowedChanged(true)
+            loadRewarded()
+        }
     }
 
     fun loadRewarded() {
-        if (!adsFeatureEnabled() || !requestAdsAllowed || loading || rewarded != null) return
+        if (!rewardedFeatureEnabled() || !requestAdsAllowed || loading || rewarded != null) return
         loading = true
         RewardedAd.load(context, BuildConfig.ADMOB_REWARDED_AD_UNIT_ID, AdRequest.Builder().build(),
             object : RewardedAdLoadCallback() {
@@ -124,7 +136,7 @@ class RewardedAdController(
         onClosedWithoutReward: () -> Unit,
         onUnavailable: () -> Unit,
     ) {
-        if (!adsFeatureEnabled() || !requestAdsAllowed || showing) {
+        if (!rewardedFeatureEnabled() || !requestAdsAllowed || showing) {
             onUnavailable()
             return
         }
@@ -136,15 +148,18 @@ class RewardedAdController(
         rewarded = null
         onReadyChanged(false)
         showing = true
+        onFullScreenAdShowingChanged(true)
         var earned = false
         ad.fullScreenContentCallback = object : FullScreenContentCallback() {
             override fun onAdDismissedFullScreenContent() {
                 showing = false
+                onFullScreenAdShowingChanged(false)
                 if (!earned) onClosedWithoutReward()
                 loadRewarded()
             }
             override fun onAdFailedToShowFullScreenContent(error: com.google.android.gms.ads.AdError) {
                 showing = false
+                onFullScreenAdShowingChanged(false)
                 onUnavailable()
                 loadRewarded()
             }

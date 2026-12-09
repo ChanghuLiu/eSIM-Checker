@@ -159,7 +159,7 @@
     <string name="privacy_local_device_data">Device manufacturer, model, Android version, and eSIM capability information are processed locally only.</string>
     <string name="privacy_no_account">No account is required.</string>
     <string name="privacy_no_backend">No backend server is used.</string>
-    <string name="privacy_no_ads_analytics">No advertising or analytics SDK is included.</string>
+    <string name="privacy_no_ads_analytics">Ads are provided by Google Mobile Ads when enabled; no separate analytics SDK is used.</string>
     <string name="privacy_no_guarantee">The app does not guarantee compatibility with a specific carrier or eSIM provider.</string>
     <string name="contact_label">Contact:</string>
     <string name="contact_email" translatable="false">selena@regevidencehub.com</string>
@@ -197,7 +197,7 @@
     <string name="instruction_step_number" translatable="false">%1$d</string>
 
     <string name="copy_full_report_template">Manufacturer: %1$s\nModel: %2$s\nAndroid version: %3$s\neSIM Hardware: %4$s\neSIM Service: %5$s\nAndroid eSIM API: %6$s\nAndroid detection: %7$s\nSystem settings verification: %8$s</string>
-    <string name="privacy_ads_data">When Rewarded ads are enabled, Google Mobile Ads may collect and share your IP address (which may estimate general location), app interactions such as taps and video views, diagnostic information, and device/account identifiers for advertising, analytics, and fraud prevention. Data is encrypted in transit. Ads may be preloaded; watching one is optional. Where shown, use Ad privacy options to manage consent choices.</string>
+    <string name="privacy_ads_data">When ads are enabled, including Banner and Rewarded ads, Google Mobile Ads may collect and share your IP address (which may estimate general location), app interactions such as taps and video views, diagnostic information, and device/account identifiers for advertising, analytics, and fraud prevention. Data is encrypted in transit. Ads may be preloaded; watching one is optional. Where shown, use Ad privacy options to manage consent choices.</string>
     <string name="ad_privacy_options">Ad privacy options</string>
     <string name="check_esim">Check eSIM</string>
     <string name="check_entry_title">Check your eSIM compatibility</string>

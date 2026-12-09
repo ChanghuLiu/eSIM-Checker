@@ -125,7 +125,7 @@
     <string name="privacy_local_device_data">设备制造商、型号、Android 版本和 eSIM 功能信息仅在本地处理。</string>
     <string name="privacy_no_account">无需账户。</string>
     <string name="privacy_no_backend">不使用后端服务器。</string>
-    <string name="privacy_no_ads_analytics">不包含广告或分析 SDK。</string>
+    <string name="privacy_no_ads_analytics">启用广告时由 Google Mobile Ads 提供；不使用独立的分析 SDK。</string>
     <string name="privacy_no_guarantee">本应用不保证与特定运营商或 eSIM 提供商兼容。</string>
     <string name="contact_label">联系方式：</string>
     <string name="send_feedback">发送反馈</string>
@@ -158,7 +158,7 @@
     <string name="pro_pdf_saved">PDF 报告已保存。</string>
     <string name="pro_pdf_error">无法生成 PDF 报告。</string>
     <string name="privacy_purchase_processing">Pro 购买由 Google Play 处理。应用会在本机保存 Pro 权益状态，以便通过查询 Google Play 购买记录恢复权限。</string>
-    <string name="privacy_ads_data">启用激励广告后，Google Mobile Ads 可能会收集并共享您的 IP 地址（可能用于估算大致位置）、应用互动（如点击和视频观看）、诊断信息，以及用于广告、分析和防欺诈的设备/账号标识符。传输中的数据会加密。广告可能会预加载；观看广告是自愿的。如应用中显示相关入口，可在“广告隐私选项”中管理同意。</string>
+    <string name="privacy_ads_data">启用广告（包括横幅和激励广告）时，Google Mobile Ads 可能会收集并共享您的 IP 地址（可能用于估算大致位置）、应用互动（如点击和视频观看）、诊断信息，以及用于广告、分析和防欺诈的设备/账号标识符。传输中的数据会加密。广告可能会预加载；观看广告是自愿的。如应用中显示相关入口，可在“广告隐私选项”中管理同意。</string>
     <string name="ad_privacy_options">广告隐私选项</string>
     <string name="check_esim">检查 eSIM</string>
     <string name="check_entry_title">检查您的 eSIM 兼容性</string>

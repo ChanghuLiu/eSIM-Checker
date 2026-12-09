@@ -68,6 +68,7 @@ import androidx.lifecycle.Lifecycle
 import androidx.lifecycle.LifecycleEventObserver
 import androidx.lifecycle.compose.LocalLifecycleOwner
 import com.esim.checker.LocalPdfReport
+import com.esim.checker.BannerAdsPolicy
 import com.esim.checker.ProPurchaseManager
 import com.esim.checker.ProPurchaseState
 import com.esim.checker.RewardedAdController
@@ -129,6 +130,15 @@ private enum class PurchaseSignal {
     FAIL,
 }
 
+private fun shouldShowBanner(requestsAllowed: Boolean, fullScreenAdShowing: Boolean): Boolean =
+    requestsAllowed &&
+        !fullScreenAdShowing &&
+        BannerAdsPolicy.canLoad(
+            isDebug = BuildConfig.DEBUG,
+            enabled = BuildConfig.BANNER_ADS_ENABLED,
+            unitId = BuildConfig.ADMOB_BANNER_AD_UNIT_ID,
+        )
+
 @Composable
 fun EsimCheckerApp(
     result: EsimCompatibilityResult?,
@@ -146,6 +156,8 @@ fun EsimCheckerApp(
     var rewardReady by remember { mutableStateOf(false) }
     var adCheckMessage by remember { mutableStateOf<Int?>(null) }
     var adPrivacyOptionsRequired by remember { mutableStateOf(false) }
+    var adRequestsAllowed by remember { mutableStateOf(false) }
+    var fullScreenAdShowing by remember { mutableStateOf(false) }
     val rewardedAds = remember(applicationContext) {
         RewardedAdController(
             context = applicationContext,
@@ -154,6 +166,8 @@ fun EsimCheckerApp(
                 if (it) adCheckMessage = null
             },
             onPrivacyOptionsRequiredChanged = { adPrivacyOptionsRequired = it },
+            onAdRequestsAllowedChanged = { adRequestsAllowed = it },
+            onFullScreenAdShowingChanged = { fullScreenAdShowing = it },
         )
     }
     LaunchedEffect(rewardedAds) {
@@ -285,6 +299,7 @@ fun EsimCheckerApp(
         AppPage.MAIN -> if (result == null) {
             CheckEntryScreen(
                 rewardReady = rewardReady,
+                showBanner = shouldShowBanner(adRequestsAllowed, fullScreenAdShowing),
                 message = adCheckMessage?.let { stringResource(it) },
                 onWatchAdAndCheck = watchAdAndCheck,
             )
@@ -294,6 +309,7 @@ fun EsimCheckerApp(
                 manualVerificationResult = manualVerificationResult,
                 showManualVerification = showManualVerification,
                 rewardReady = rewardReady,
+                showBanner = shouldShowBanner(adRequestsAllowed, fullScreenAdShowing),
                 message = adCheckMessage?.let { stringResource(it) },
                 onWatchAdAndCheck = watchAdAndCheck,
                 onOpenSettings = openSettings,
@@ -388,10 +404,16 @@ fun EsimCheckerApp(
 @Composable
 private fun CheckEntryScreen(
     rewardReady: Boolean,
+    showBanner: Boolean,
     message: String?,
     onWatchAdAndCheck: () -> Unit,
 ) {
-    Scaffold(containerColor = MaterialTheme.colorScheme.background) { contentPadding ->
+    Scaffold(
+        containerColor = MaterialTheme.colorScheme.background,
+        bottomBar = {
+            if (showBanner) AdaptiveBannerAd(BuildConfig.ADMOB_BANNER_AD_UNIT_ID)
+        },
+    ) { contentPadding ->
         Column(
             modifier = Modifier
                 .fillMaxSize()
@@ -454,6 +476,7 @@ private fun CompatibilityScreen(
     manualVerificationResult: ManualVerificationResult,
     showManualVerification: Boolean,
     rewardReady: Boolean,
+    showBanner: Boolean,
     message: String?,
     onWatchAdAndCheck: () -> Unit,
     onOpenSettings: () -> Unit,
@@ -469,7 +492,12 @@ private fun CompatibilityScreen(
     val copiedMessage = stringResource(R.string.full_report_copied)
     val symbolDescription = stringResource(status.symbolDescriptionRes)
 
-    Scaffold(containerColor = MaterialTheme.colorScheme.background) { contentPadding ->
+    Scaffold(
+        containerColor = MaterialTheme.colorScheme.background,
+        bottomBar = {
+            if (showBanner) AdaptiveBannerAd(BuildConfig.ADMOB_BANNER_AD_UNIT_ID)
+        },
+    ) { contentPadding ->
         Column(
             modifier = Modifier
                 .fillMaxSize()
